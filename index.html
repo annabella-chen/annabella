@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,37 @@
 <link rel="stylesheet" href="style.css">
 <style>
 .reflection-subhead{font-weight:700;font-size:1.05rem;margin:1.5em 0 .45em;letter-spacing:.02em;color:#2b2b2b;}
+
+.week9-gallery {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.week9-gallery figure {
+    margin: 0;
+}
+
+.week9-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.week9-gallery figcaption {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin-top: 10px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .week9-gallery {
+        grid-template-columns: 1fr;
+    }
+}
 </style>
 </head>
 <body>
@@ -124,6 +156,7 @@
 
 <div class="reflection-soft-wrap">
 <div class="reflection-content">
+
 <div class="reflection-page active" data-tab="w1">
 <h3>WEEK 01 — Introducing Digital Practices</h3>
 <p>In Week 1's lecture delivered by Dr Holly Steel, we explored core ideas of digital practices. Starting from the classic debate "Is Google making us stupid?", the discussion expanded to modern-day worries about generative AI and compared three frameworks: technological determinism, SCOT and social-shaping theory.</p>
@@ -132,6 +165,7 @@
 <p>Baym (2010) argues against technological determinism: the meaning of a technology is not built into the technology itself, but is assigned by people through everyday use, social norms and cultural context. In other words, digital media do not automatically change society; people make sense of, and reshape, them. This changed how I see everyday digital spaces. Before this session, I only thought social media and websites were simple places to share information. Now I understand they are spaces shaped by human behaviour and social choices, which is why studying digital practices means studying people as much as studying tools.</p>
 <p>Thinking with Baym, when I design my own pages I should consider who will visit them and what meaning they might take away, rather than focusing only on the technical side of building.</p>
 </div>
+
 <div class="reflection-page" data-tab="w2">
 <h3>WEEK 02 — Building the Web: Code, Visibility and Agency</h3>
 <p>Week 2 got me thinking about usability through a site I visit often, Xiaohongshu. Its clean layout and personalised recommendations make it really easy to use. Even so, its algorithm tends to push popular content more, and some interesting niche posts get buried. It made me see that smooth user experience is not natural or neutral. It comes from a series of built-in choices about what people can and cannot see.</p>
@@ -139,6 +173,7 @@
 <p>The module showed us two options for building our portfolio websites: Campus Press, and working with VS Code and GitHub Pages. I chose VS Code and GitHub Pages. Campus Press relies a lot on ready-made templates, and that does not leave much space for me to create freely. I enjoy designing things myself, so coding with HTML and CSS gives me far more creative control.</p>
 <p>In the workshop, I picked up the basics of HTML and CSS. I started to build simple pages and work out how a website is put together. Unlike big platforms where the structure and display logic are already fixed, my own site lets me decide the layout, the order of my work and what I want visitors to notice. Every choice I make will change how people experience my work.</p>
 </div>
+
 <div class="reflection-page" data-tab="w3">
 <h3>WEEK 03 — Scraping the Web: Data, Choice and Ethics</h3>
 <p class="reflection-subhead">Seeing the Internet Differently</p>
@@ -162,6 +197,7 @@
 <p>Doing this activity helped me connect everything back to my portfolio site. Building my own site taught me how web content gets constructed and published. Scraping showed me how that same published content can be read, extracted and turned into data. Both experiences peeled back the surface of the internet I normally just browse.</p>
 <p>It made me want to learn more about online datasets and the quiet patterns hidden inside web data. I now understand that digital-methods research is not just about discovering ready-made facts hidden online. It actively decides what we get to notice. I am still new to web scraping, but I will never look at the inspect tool in quite the same way again.</p>
 </div>
+
 <div class="reflection-page" data-tab="w4">
 <h3>WEEK 04 — Creating a Dataset</h3>
 <p class="reflection-subhead">Developing the research question</p>
@@ -196,6 +232,7 @@
 <img src="images/week4.png" alt="Week 04 dataset work">
 </div>
 </div>
+
 <div class="reflection-page" data-tab="w5">
 <h3>WEEK 05 — Reflecting on Dataset Findings and Learning Excel Data Visualisation</h3>
 <p>In class we shared observations from the Week 4 dataset work. We managed to organise and code the policy documents, but our findings only reflected formal written rules rather than users' real experiences, so we were only partially successful. We collected publicly available text from official websites and left out the voices of students and teaching staff; if I had more time and resources, I would run a second research phase with student interviews and surveys to give a fuller picture of how these policies operate in practice.</p>
@@ -205,6 +242,7 @@
 <img src="images/week5.png" alt="Week 05 Excel data visualisation">
 </div>
 </div>
+
 <div class="reflection-page" data-tab="w6">
 <h3>WEEK 06 — Identity, Algorithmic Identity, and Data</h3>
 <p>This week's workshop used three tasks to explore identity online: Input (what data we share with platforms), Output (what platforms show us back based on how they understand "us"), and Process (using Sumpter's (2018) method to imitate how platforms profile users). In the Process task I manually categorised social media posts into fixed categories. When a video covered several topics at once, I chose the category that took the largest share of the content; when there was no clear main topic, I looked for the broadest overlap. I realised that however I widened or narrowed the categories, rich content was always simplified, and some voices were dropped.</p>
@@ -213,12 +251,14 @@
 <p>The second argument is that algorithms extract from us, and what matters most is not the content we post but metadata. Cheney-Lippold (2017) shows that an inbox's metadata — who we message, when, and how long we read — already assembles a descriptive social network without reading a single word; Sumpter (2018) adds that "it is the accumulation of many different likes that reveals our personalities, not any single click," and that unlike forgiving friends, algorithms systematically collect and analyse our emotional state for profit. In my Process task I only labelled visible content, but the lecture showed that the data I never consciously chose to share — timing, duration, patterns — is what builds the profile.</p>
 <p>The third argument is that datafication produces a "data double": a collection of scores, categories and risk profiles that stands in for the person, and Eubanks (2018) documents how welfare systems already judge people through these risk scores instead of meeting them face to face. The fourth argument pushes back against the popular idea that we are fully in control online: Turkle's (1997) early MUD research was optimistic that we could freely rewrite ourselves, but today that agency is constrained by commercial logic and extraction. My own categorisation task was a small reminder of this: even when I classify someone myself, I simplify them into a category, and the algorithm version of me may differ from who I think I am. The question the seminar left us — where human agency still sits under algorithmic identity — is where my own negotiation space begins.</p>
 </div>
+
 <div class="reflection-page" data-tab="w7">
 <h3>WEEK 07 — Reflective Pause</h3>
 <p>In Week 7 we shared the challenges we encountered using Sumpter's method. The hardest part was deciding the category of each post, especially videos that cover several topics at once and posts with several photos on different themes. I chose the category that took the largest share of the content, and when there was no clear main topic, I looked for the broadest point of overlap. I also realised that no set of categories can classify rich content accurately; something is always simplified.</p>
 <p>We also rated five excerpts from 0–100% for likelihood of being AI-generated, and every group produced different scores and explanations. Sumpter (2018) reminds us that prediction models are only as reliable as their data and assumptions, and the wide disagreement between groups showed how uncertain human judgement is when facing the same unknown material.</p>
 <p>This reflective pause made me see that classification and detection are never fully objective, whether done by a person or an algorithm; both rely on incomplete categories and leave room for error.</p>
 </div>
+
 <div class="reflection-page" data-tab="w8">
 <h3>WEEK 08 — Digital Ecologies</h3>
 <p>Week 8 introduced digital ecologies. In the workshop we slowed down and sensed our environment directly, focusing on touch, smell, hearing and temperature rather than sight alone, and then translated our experience into a sensory map using colours and symbols. I noticed that when I stopped relying only on sight, my other senses became sharper, and the place felt different from how I usually experience it through maps, photos and videos online.</p>
@@ -229,6 +269,99 @@
 <p>Searle et al. (2024), in the introduction to Digital Ecologies: Mediating More-than-Human Worlds, examine how digital media mediate our relations with more-than-human worlds — animals, plants, weather and environments — and state that their position is neither diagnostic nor deterministic; the aim is to raise questions rather than give answers. Our practice had no standard answer either: it used different ways of sensing to rethink our relationship with the non-human world.</p>
 <p>Two things stood out. First, senses have a "priority": I usually rely on sight and hearing, while touch, smell and temperature are almost ignored, and digital media can mainly pass on sight and sound. Second, turning experience into a map is a kind of translation: choosing colours and symbols keeps the overall atmosphere but loses exact textures, just as data classification simplifies rich content. Every act of sharing, digital or not, is a positioned translation rather than a perfect copy of reality.</p>
 </div>
+
+<div class="reflection-page" data-tab="w9">
+
+<h3>WEEK 09 — Senses and Sensing: Plant Switching</h3>
+
+<p class="reflection-subhead">Workshop Overview</p>
+
+<p>Following last week's sensory mapping activity, this week we explored sensing through Plant Switching. We used simple electronic components to create an interactive device involving humans and plants.</p>
+
+<p>Gabrys (2018) discusses how lichens respond to environmental changes and provide evidence of air pollution. This reading encouraged me to consider sensing beyond human sensory organs and electronic sensors.</p>
+
+<p class="reflection-subhead">Experimental Materials and Initial Task</p>
+
+<p>The materials used in this workshop included a battery, LEDs, crocodile clips, aluminium foil and plants. The original task was to construct a simple series circuit involving human contact with a plant.</p>
+
+<p>Having studied electrical engineering before, I was familiar with the basic principles of electrical circuits. At first, I thought this would be a very easy task. However, using plants and human contact to create an interactive device was a new experience for me.</p>
+
+<p class="reflection-subhead">Designing Our Plant Switching Circuit</p>
+
+<p>Our group wanted to make the experiment more interactive, so we decided to construct two parallel branches instead of a single series circuit.</p>
+
+<p>We selected a yellow flower and a green leaf as two separate contact points. We wrapped aluminium foil around the selected parts of the plant and connected them to the circuit using crocodile clips. One branch contained a yellow LED, while the other contained a green LED. We also wrapped aluminium foil around a finger and connected it to the circuit.</p>
+
+<p>We deliberately matched the colours of the LEDs with those of the flower and the leaf. I thought this would help participants understand the connection between their actions and the feedback without additional explanation.</p>
+
+<p class="reflection-subhead">Testing and Observations</p>
+
+<p>After assembling the circuit, we tested the two branches separately.</p>
+
+<div class="week9-gallery">
+
+<figure>
+<p style="font-weight:600;text-align:center;">Test 1 — Touching the flower</p>
+<img src="images/1week9.jpg" alt="Yellow LED activated through contact with the flower" loading="lazy">
+<figcaption>Figure 1. Activating the yellow LED through contact with the flower.</figcaption>
+</figure>
+
+<figure>
+<p style="font-weight:600;text-align:center;">Test 2 — Touching the leaf</p>
+<img src="images/2week9.jpg" alt="Green LED activated through contact with the leaf" loading="lazy">
+<figcaption>Figure 2. Activating the green LED through contact with the leaf.</figcaption>
+</figure>
+
+</div>
+
+<p>When the finger covered with aluminium foil touched the contact point on the yellow flower, the yellow LED illuminated. When we moved the finger to the contact point on the green leaf, the green LED illuminated instead.</p>
+
+<p>Both branches produced the responses we had intended. By changing the position of the finger, we could choose which LED to activate.</p>
+
+<p>However, I noticed that the LED sometimes took a little while to illuminate. I was curious about this delay because I had expected an immediate response. I also observed that the LED became dimmer when the human body was introduced into the circuit. My first thought was that this might be related to electrical resistance, although we did not take measurements to confirm this.</p>
+
+<p class="reflection-subhead">Questions Raised During the Workshop</p>
+
+<p>When we presented our circuit, the tutor asked whether the LEDs could illuminate without human participation. We answered yes. However, when the tutor asked what difference human participation made beyond the physical operation of the circuit, I found myself unable to give a clear answer.</p>
+
+<p>It was at this point that I began to realise that the philosophical questions behind this simple circuit were far more complex than I had expected.</p>
+
+<p>If we could illuminate the LED without human contact, why did we introduce the human body into the circuit? Was I controlling the technology, or had my body become part of it? What role did the plant play in this interaction?</p>
+
+<p>I also began to wonder about the relationship between human senses and technological sensing. If technological feedback differs from our own bodily experiences, which should we trust more?</p>
+
+<p>I did not have clear answers to these questions at the time.</p>
+
+<p class="reflection-subhead">From Electrical Engineering to Digital Media</p>
+
+<p>Looking back, I realised that my engineering background had influenced the way I approached this workshop. I was more concerned with whether the circuit worked and how I could explain its behaviour.</p>
+
+<p>Chao et al. (2024) discuss toolmaking as a critical technical practice. This helped me understand why building a simple circuit could be meaningful in digital media studies. Making the device ourselves gave us an opportunity to examine the decisions behind its design.</p>
+
+<p>Barad's (2007) concept of intra-action also encouraged me to reconsider my position in the experiment. Although I could choose which part of the plant to touch, my body was also involved in producing the electrical response.</p>
+
+<p>I found this change in perspective particularly interesting. Something that seemed familiar to me from an engineering perspective became a new subject of investigation in digital media.</p>
+
+<p class="reflection-subhead">Further Reflection</p>
+
+<p>After the workshop, I continued to think about the role of the plant. Although we had used a real plant in our experiment, most of our attention was directed towards the LEDs. We knew whether the circuit worked, but we had learned very little about the plant itself.</p>
+
+<p>If I repeated this experiment, I would like to compare different plant materials under similar conditions and observe whether they produce different electrical responses. I would also be interested in seeing how other participants might design their own plant switching devices.</p>
+
+<p>This workshop reminded me of our sensory mapping activity in Week 8. Last week, I used colours to represent my experiences of texture and temperature. This week, we used coloured lights to represent different electrical responses.</p>
+
+<p>Both activities made me more aware of the choices involved in representing an experience. I now pay more attention to what a technological device allows me to observe and what remains outside its feedback.</p>
+
+<p class="reflection-subhead">References</p>
+
+<p style="font-size:0.85rem;">Barad, K. 2007. <em>Meeting the universe halfway: quantum physics and the entanglement of matter and meaning.</em> Durham: Duke University Press.</p>
+
+<p style="font-size:0.85rem;">Chao, J., van Geenen, D., Gerlitz, C. and van der Vlist, F.N. 2024. Digital methods for sensory media research: Toolmaking as a critical technical practice. <em>Convergence.</em> 30(1), pp.236–263.</p>
+
+<p style="font-size:0.85rem;">Gabrys, J. 2018. Sensing lichens: From ecological microcosms to environmental subjects. <em>Third Text.</em> 32(2–3), pp.350–367.</p>
+
+</div>
+
 </div>
 
 <div class="reflection-tabs">
@@ -240,7 +373,9 @@
 <button class="reflection-tab" data-target="w6" style="--tab:#c9e4f0;">WEEK 06</button>
 <button class="reflection-tab" data-target="w7" style="--tab:#e8d9b8;">WEEK 07</button>
 <button class="reflection-tab" data-target="w8" style="--tab:#d9ead3;">WEEK 08</button>
+<button class="reflection-tab" data-target="w9" style="--tab:#e4d5ed;">WEEK 09</button>
 </div>
+
 </div>
 </section>
 
@@ -255,22 +390,26 @@
 <script>
 const tabs = document.querySelectorAll('.reflection-tab');
 const pages = document.querySelectorAll('.reflection-page');
+
 tabs.forEach(tab=>{
-tab.onclick = ()=>{
-const target = tab.dataset.target;
-tabs.forEach(t=>t.classList.remove('active'));
-tab.classList.add('active');
-pages.forEach(p=>{
-if(p.dataset.tab === target){
-p.classList.remove('active');
-void p.offsetWidth;
-p.classList.add('active');
+    tab.onclick = ()=>{
+        const target = tab.dataset.target;
+
+        tabs.forEach(t=>t.classList.remove('active'));
+        tab.classList.add('active');
+
+        pages.forEach(p=>{
+            if(p.dataset.tab === target){
+                p.classList.remove('active');
+                void p.offsetWidth;
+                p.classList.add('active');
             }else{
-p.classList.remove('active');
+                p.classList.remove('active');
             }
         })
     }
 })
 </script>
+
 </body>
 </html>
