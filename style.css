@@ -662,3 +662,32 @@ h2 span {
         transition: none !important;
     }
 }
+/* Original illustration */
+
+.hero-art {
+    background: transparent;
+}
+
+.art-frame {
+    max-width: 360px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.art-frame img {
+    width: 100%;
+    height: auto;
+    border: none;
+    filter: grayscale(100%) contrast(1.8);
+    mix-blend-mode: multiply;
+}
+
+.art-label {
+    font-size: 11px;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #a88a9c;
+}
